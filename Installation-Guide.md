@@ -1,6 +1,4 @@
-Welcome to the Freight-Frenzy wiki!
 
-# Installation Guide
 1. Navigate to Settings > Security on your phone
 2. Check the option Unknown sources
 3. Tap OK on the prompt message
