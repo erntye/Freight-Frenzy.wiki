@@ -1,4 +1,3 @@
-# Rules
 Freight Frenzy is an endless game where the aim is to gain as many points as possible before losing all your lives!
 
 Initially, the player controls a delivery truck driving around in the port.  There are 3 possible lanes: left, right, and centre. 
